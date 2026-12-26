@@ -1,5 +1,43 @@
 # S20 → S26-Class NEXUS Mobile Workstation
 
+<!-- GE14-2-FINAL-RELEASE:BEGIN -->
+
+## Current accepted delivery - GE-14.2
+
+Galaxy Evolution remains an Android 13 / One UI 5.1 software and workstation modernization project for the existing Samsung Galaxy S20 SM-G981U.
+
+The physical performance assessment is closed with documented measurement limitations.
+
+| Verified outcome | Result |
+| --- | --- |
+| Display configuration | FHD+ restored; 120 Hz indication verified |
+| Animation scales | 0.5 preserved |
+| Essential functionality | Passed |
+| User-reported responsiveness | Better |
+| Final battery temperature | 37.6 C |
+| Final Android thermal status | Light |
+| Additional expenditure | UGX 0 |
+| Permanent performance improvement | Not scientifically established |
+
+The GE-14.2 observation-store delivery preserves the accepted performance-intelligence foundation and provides persistent, integrity-checked performance observations.
+
+Accepted evidence includes 17 historical statistical regression tests, three observation-store regression tests and 11 final physical-validation implementation tests. These results describe different test scopes and are not equivalent to full-device performance certification.
+
+Accepted implementation commit:
+
+5000535d39580af62b1e92fcf8331b7f7703613a
+
+Final physical acceptance SHA256:
+
+BF8E6E4B6A0F31CCA454429FBE8F6C94CA4E5E2A2863424A3834D573AF09B7B8
+
+The S26 reference is an aspirational software-experience benchmark, not a claim that the Galaxy S20 possesses newer hardware capabilities.
+
+See [GE-14.2 release notes](docs/RELEASE-GE14.2.md) for limitations and reproducible release verification. Git branch and publication status must be established from actual Git references.
+
+<!-- GE14-2-FINAL-RELEASE:END -->
+
+
 A single project with two coordinated goals:
 
 1. Transform the existing Samsung Galaxy S20 into a substantially more capable mobile developer workstation, using the Galaxy S26 Ultra as the current reference benchmark while pursuing capabilities beyond a stock phone where technically and safely achievable.
@@ -38,6 +76,6 @@ These are not separate projects. Device modernization and NEXUS/JARVIS integrati
 
 ## Current repository status
 
-This repository was created empty. This initial commit establishes project intent, known baseline, roadmap, and guardrails. It does not modify the phone, local source repositories, firmware, or NEXUS runtime.
+The repository began with project intent, a device baseline, roadmap and guardrails. The GE-14.2 release adds the locally validated performance observation component and documents the completed bounded physical assessment. See the current release status above.
 
 See [ROADMAP](docs/ROADMAP.md), [DEVICE BASELINE](docs/DEVICE-BASELINE.md), [ENGINEERING GUARDRAILS](docs/ENGINEERING-GUARDRAILS.md), and [ENGINEERING METHODOLOGY](docs/ENGINEERING-METHODOLOGY.md).

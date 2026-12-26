@@ -1,5 +1,46 @@
 # Project Roadmap
 
+<!-- GE14-2-FINAL-RELEASE:BEGIN -->
+
+## Accepted checkpoint - GE-14.2
+
+### Completed within the delivered scope
+
+- [x] Preserve the original SM-G981U Android installation and essential functionality.
+- [x] Complete bounded physical CPU, resource, startup and graphical investigation with documented measurement limitations.
+- [x] Verify the original FHD+ and 120 Hz display configuration.
+- [x] Preserve existing animation settings at 0.5.
+- [x] Accept the existing statistical performance-intelligence foundation.
+- [x] Accept the persistent observation-store component and its targeted regression tests.
+- [x] Close the current physical assessment without speculative further tuning.
+
+### Not established or outside the completed scope
+
+- Sustained, causal application-startup improvements.
+- Permanent GPU, CPU, memory or battery-performance transformation.
+- Complete frame-presentation and end-to-end application coverage.
+- Galaxy S26-equivalent physical hardware capabilities.
+- Production NEXUS/JARVIS deployment beyond existing accepted evidence.
+
+### Software delivery
+
+The release integrates the existing accepted commit and synchronizes documentation. Main-branch integration and remote publication are verified separately by actual Git references.
+
+Accepted implementation commit:
+
+5000535d39580af62b1e92fcf8331b7f7703613a
+
+Final physical acceptance SHA256:
+
+BF8E6E4B6A0F31CCA454429FBE8F6C94CA4E5E2A2863424A3834D573AF09B7B8
+
+Additional expenditure: UGX 0.
+
+Do not reopen the closed physical assessment without a new, independently authorized objective and specific new evidence.
+
+<!-- GE14-2-FINAL-RELEASE:END -->
+
+
 The roadmap advances one unified project through two coordinated goals: (A) S20 hardware/software modernization toward and beyond the current Galaxy S26 Ultra reference experience, and (B) NEXUS/JARVIS integration on the same device.
 
 No phase may violate the engineering guardrails in the repository README.
@@ -16,7 +57,7 @@ No phase may violate the engineering guardrails in the repository README.
 - [ ] Capture current device UX/performance baseline and reproducible acceptance checks.
 - [ ] Establish verified backup/recovery evidence before any state-changing operation.
 
-## Next execution milestone — GE-S20-03A
+## Historical planned milestone (superseded for this physical session) — GE-S20-03A
 
 GE-S20-02C collection is recorded. Its analysis shows 90% storage use, a visible 49.9 GiB Android shared-storage subtree, approximately 2.71 GiB MemAvailable, and an unusual CPU policy min=max=current snapshot. These findings are not sufficient to authorize cleanup or CPU tuning. GE-S20-03A performs read-only attribution and repeated sampling only.
 
