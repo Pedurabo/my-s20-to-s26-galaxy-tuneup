@@ -1,4 +1,4 @@
-# S20 → S26-Class NEXUS Mobile Workstation
+# S20 â†’ S26-Class NEXUS Mobile Workstation
 
 <!-- GE14-2-FINAL-RELEASE:BEGIN -->
 
@@ -79,3 +79,31 @@ These are not separate projects. Device modernization and NEXUS/JARVIS integrati
 The repository began with project intent, a device baseline, roadmap and guardrails. The GE-14.2 release adds the locally validated performance observation component and documents the completed bounded physical assessment. See the current release status above.
 
 See [ROADMAP](docs/ROADMAP.md), [DEVICE BASELINE](docs/DEVICE-BASELINE.md), [ENGINEERING GUARDRAILS](docs/ENGINEERING-GUARDRAILS.md), and [ENGINEERING METHODOLOGY](docs/ENGINEERING-METHODOLOGY.md).
+
+<!-- GE17_FINAL_RELEASE_START -->
+
+## Final release - GE-17
+
+**The agreed Galaxy S20 tuneup is completed and physically accepted.**
+
+Galaxy Evolution now provides one operational entry point for the existing
+Samsung device management tools, offline dashboard and historical intelligence.
+
+- Physical device: Samsung Galaxy S20, SM-G981U
+- Unified device tools: 17
+- GE-15 integration acceptance: 8/8
+- Physical management dashboard: accepted
+- Outstanding agreed tuneup requirements: none
+- Additional paid dependencies: none
+
+Run from Windows PowerShell 5.1:
+
+    & ".\tools\Invoke-GalaxyTuneup.ps1"
+
+For the final implementation summary, operating commands, physical acceptance
+and documented limitations, see the [GE-17 final release](docs/GE-17-FINAL-RELEASE.md).
+
+This is a software modernization and management project, not a replacement
+of the physical Galaxy S20 hardware with a newer Galaxy model.
+
+<!-- GE17_FINAL_RELEASE_END -->
