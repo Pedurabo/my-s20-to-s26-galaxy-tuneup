@@ -10,12 +10,17 @@ No phase may violate the engineering guardrails in the repository README.
 - [x] Record verified model identifier: SM-G981U.
 - [x] Record GE-NX-02B static candidate acceptance and explicit deployment deferral.
 - [x] Reconfirm live device identity, Android build, security patch, CSC/carrier configuration, bootloader lock property, storage and battery service readings using read-only GE-S20-01B inspection.
-- [ ] Complete GE-S20-02 automated read-only device intelligence: storage-category inventory, installed-package inventory, resource/thermal observations and reproducible performance baseline.
+- [x] Complete corrected GE-S20-02C read-only collection: filesystem usage, shared Android storage breakdown, 88 third-party package identifiers, memory, CPU policies and one five-second CPU sample. See [GE-S20-02C results](GE-S20-02C-RESULTS.md).
+- [ ] Complete GE-S20-03A attribution: explain unclassified storage usage and independently re-sample CPU policies/governors and idle/load behavior.
 - [ ] Inventory installed apps, permissions, accessibility, device-admin/profile ownership, connectivity and current NEXUS/JARVIS health without modifying them.
 - [ ] Capture current device UX/performance baseline and reproducible acceptance checks.
 - [ ] Establish verified backup/recovery evidence before any state-changing operation.
 
-## Next execution milestone — GE-S20-02
+## Next execution milestone — GE-S20-03A
+
+GE-S20-02C collection is recorded. Its analysis shows 90% storage use, a visible 49.9 GiB Android shared-storage subtree, approximately 2.71 GiB MemAvailable, and an unusual CPU policy min=max=current snapshot. These findings are not sufficient to authorize cleanup or CPU tuning. GE-S20-03A performs read-only attribution and repeated sampling only.
+
+## Historical milestone — GE-S20-02
 
 Use algorithm-driven, repeatable batch processing orchestrated through Windows PowerShell 5.1. Follow [ENGINEERING METHODOLOGY](ENGINEERING-METHODOLOGY.md): inspect, baseline, model, plan, preflight, protect, stage, execute, validate, compare, rollback when appropriate, and record. GE-S20-02 is read-only and must not delete data, change settings, install packages, update firmware, restart the phone or interrupt connectivity.
 
