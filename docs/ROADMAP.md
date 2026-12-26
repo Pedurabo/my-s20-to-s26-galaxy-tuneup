@@ -1,0 +1,61 @@
+# Project Roadmap
+
+The roadmap advances one unified project through two coordinated goals: (A) S20 hardware/software modernization toward and beyond the current Galaxy S26 Ultra reference experience, and (B) NEXUS/JARVIS integration on the same device.
+
+No phase may violate the engineering guardrails in the repository README.
+
+## Phase 0 — Establish truth and preserve the working phone
+
+- [x] Establish the dedicated GitHub repository and project charter.
+- [x] Record verified model identifier: SM-G981U.
+- [x] Record GE-NX-02B static candidate acceptance and explicit deployment deferral.
+- [ ] Reconfirm live device identity, Android build, security patch, CSC/carrier configuration, bootloader state, storage, battery and thermal health using read-only inspection.
+- [ ] Inventory installed apps, permissions, accessibility, device-admin/profile ownership, connectivity and current NEXUS/JARVIS health without modifying them.
+- [ ] Capture current device UX/performance baseline and reproducible acceptance checks.
+- [ ] Establish verified backup/recovery evidence before any state-changing operation.
+
+## Phase 1 — S26-class experience using supported, reversible changes
+
+- [ ] Compare current S20 software and feature support against the S26 Ultra reference.
+- [ ] Identify supported updates and settings improvements available to this exact SM-G981U variant and its carrier/CSC.
+- [ ] Improve responsiveness, multitasking, usability, privacy and battery behavior without disabling essential security or background connectivity.
+- [ ] Evaluate desktop/workstation workflows supported by the actual device and accessories.
+- [ ] Measure improvements and regressions against the Phase 0 baseline.
+
+No firmware replacement, bootloader operation, rooting, factory reset, or forced restart is in scope under current authorization.
+
+## Phase 2 — Mobile developer workstation
+
+- [ ] Design a practical on-device coding workflow: editor, terminal, Git, project navigation and secure credential handling.
+- [ ] Determine which build/test tasks are feasible locally and which should execute on the existing HP OMEN/NEXUS infrastructure.
+- [ ] Integrate secure remote development workflows without exposing private services or weakening device security.
+- [ ] Evaluate external display, keyboard, mouse and DeX workflows where supported by the exact hardware/software.
+- [ ] Validate thermal, memory, storage and battery impact under representative workloads.
+
+## Phase 3 — Unified NEXUS and JARVIS mobile experience
+
+- [ ] Preserve the existing JARVIS application and its current capabilities.
+- [ ] Integrate with the existing NEXUS Core and authorized private connectivity.
+- [ ] Deliver a coherent mobile interface for JARVIS intelligence, NEXUS status, secure development workflows and administrator-authorized actions.
+- [ ] Integrate AEGIS authorization and audit boundaries.
+- [ ] Keep read-only status and diagnostics separate from privileged execution.
+- [ ] Test end-to-end on the physical S20.
+
+## Phase 4 — Advanced capabilities and S26-benchmark reassessment
+
+- [ ] Compare delivered capabilities with the current Galaxy S26 Ultra reference.
+- [ ] Identify custom capabilities that can safely exceed stock-device workflows.
+- [ ] Prototype only after technical feasibility, threat model, resource budget, backup and rollback are documented.
+- [ ] Reassess the roadmap as Samsung software and hardware capabilities evolve.
+
+## Acceptance gates
+
+A milestone is complete only when:
+1. The implementation exists in the intended source/runtime.
+2. Relevant targeted tests pass.
+3. The physical S20 behavior is verified where applicable.
+4. Existing JARVIS, NEXUS connectivity, Tailscale, personal data and essential applications remain intact.
+5. Backup and rollback evidence exists for state-changing work.
+6. Documentation and Git state match the verified implementation.
+
+A plan, research note, APK build, or static inspection alone is not end-to-end acceptance.
