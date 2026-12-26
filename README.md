@@ -10,7 +10,7 @@ These are not separate projects. Device modernization and NEXUS/JARVIS integrati
 ## Starting device
 
 - Verified model: Samsung Galaxy S20, **SM-G981U**.
-- Historical inspection identified Android 13 and 12 GB RAM; the current Android build, firmware, security patch, bootloader state, storage health, and carrier/CSC configuration must be re-verified before any OS decision.
+- GE-S20-01B verified Android 13, One UI 5.1 property, build G981USQU3HWB5, 2023-02-01 security patch, AT&T CSC, locked bootloader property, 90% storage use and Samsung saved battery ASOC 88. See [DEVICE BASELINE](docs/DEVICE-BASELINE.md) for evidence and caveats.
 - Existing device remains the primary physical test target.
 - The S20 is a mandatory live acceptance device, not an emulator-only target.
 
@@ -29,7 +29,9 @@ These are not separate projects. Device modernization and NEXUS/JARVIS integrati
 - Preserve Tailscale, NEXUS connectivity, JARVIS, WhatsApp, banking apps, personal data, and existing device functionality.
 - No additional expenditure: UGX 0; no paid software, hosting, subscriptions, or APIs.
 - Inspect before changing. Make verified backups before source/device changes. Validate every change and provide rollback.
-- Use complete, self-contained Windows PowerShell 5.1 workflows for local implementation. Do not provide downloadable scripts unless explicitly requested.
+- Use algorithm-driven engineering and batch processing, orchestrated primarily through complete, self-contained Windows PowerShell 5.1 workflows. Do not provide downloadable scripts unless explicitly requested.
+- Use dependency graphs, explicit state machines, idempotency, preconditions/invariants/postconditions, differential measurements, constraint optimization, staged execution, validation and rollback where appropriate.
+- Follow the mandatory batch lifecycle and evidence discipline in [ENGINEERING METHODOLOGY](docs/ENGINEERING-METHODOLOGY.md).
 - Do not claim an operation or acceptance passed without execution evidence.
 - Keep changes incremental, reversible, documented, and published to Git after validation.
 - Do not repeat completed tests or rebuild accepted infrastructure without a demonstrated need.
@@ -38,4 +40,4 @@ These are not separate projects. Device modernization and NEXUS/JARVIS integrati
 
 This repository was created empty. This initial commit establishes project intent, known baseline, roadmap, and guardrails. It does not modify the phone, local source repositories, firmware, or NEXUS runtime.
 
-See [ROADMAP](docs/ROADMAP.md), [DEVICE BASELINE](docs/DEVICE-BASELINE.md), and [ENGINEERING GUARDRAILS](docs/ENGINEERING-GUARDRAILS.md).
+See [ROADMAP](docs/ROADMAP.md), [DEVICE BASELINE](docs/DEVICE-BASELINE.md), [ENGINEERING GUARDRAILS](docs/ENGINEERING-GUARDRAILS.md), and [ENGINEERING METHODOLOGY](docs/ENGINEERING-METHODOLOGY.md).
